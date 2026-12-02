@@ -104,7 +104,7 @@ A curated view of original public work. Each project links to its real repositor
 
 </details>
 
-<details><summary>Open the 26-repository public fork archive</summary>
+<details><summary>Open the 27-repository public fork archive</summary>
 
 _Forks are shown separately from original projects._
 
@@ -125,6 +125,7 @@ _Forks are shown separately from original projects._
 - [natsort](https://github.com/maharshi-coding/natsort)
 - [navigation2](https://github.com/maharshi-coding/navigation2)
 - [pyrefly](https://github.com/maharshi-coding/pyrefly)
+- [PyRIT](https://github.com/maharshi-coding/PyRIT)
 - [pytorch](https://github.com/maharshi-coding/pytorch)
 - [react-native-camera-kit](https://github.com/maharshi-coding/react-native-camera-kit)
 - [smithy-go](https://github.com/maharshi-coding/smithy-go)
@@ -193,12 +194,12 @@ _GitHub merge and Meta CodeSync integration are labeled separately. These are pu
 <!--START_SECTION:hud-->
 | Public GitHub activity | Count |
 | :-- | --: |
-| Public repositories | 47 |
+| Public repositories | 48 |
 | Original repositories | 21 |
 | Total public repository stars | 2 |
 | Integrated contributions to featured tech companies | 2 |
 | Open PRs to featured tech companies | 7 |
-| Contributions in last 365 days | 310 |
+| Contributions in last 365 days | 312 |
 
 **Primary repository languages:** Python (7), TypeScript (7), JavaScript (2), HTML (2), Go (1)
 <!--END_SECTION:hud-->
