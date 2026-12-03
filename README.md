@@ -104,12 +104,13 @@ A curated view of original public work. Each project links to its real repositor
 
 </details>
 
-<details><summary>Open the 27-repository public fork archive</summary>
+<details><summary>Open the 29-repository public fork archive</summary>
 
 _Forks are shown separately from original projects._
 
 - [amazon-kinesis-client](https://github.com/maharshi-coding/amazon-kinesis-client)
 - [amazon-vpc-cni-k8s](https://github.com/maharshi-coding/amazon-vpc-cni-k8s)
+- [android-security-lints](https://github.com/maharshi-coding/android-security-lints)
 - [aws-c-io](https://github.com/maharshi-coding/aws-c-io)
 - [aws-xray-sdk-node](https://github.com/maharshi-coding/aws-xray-sdk-node)
 - [click](https://github.com/maharshi-coding/click)
@@ -127,6 +128,7 @@ _Forks are shown separately from original projects._
 - [pyrefly](https://github.com/maharshi-coding/pyrefly)
 - [PyRIT](https://github.com/maharshi-coding/PyRIT)
 - [pytorch](https://github.com/maharshi-coding/pytorch)
+- [quiche](https://github.com/maharshi-coding/quiche)
 - [react-native-camera-kit](https://github.com/maharshi-coding/react-native-camera-kit)
 - [smithy-go](https://github.com/maharshi-coding/smithy-go)
 - [supabase](https://github.com/maharshi-coding/supabase)
@@ -194,12 +196,12 @@ _GitHub merge and Meta CodeSync integration are labeled separately. These are pu
 <!--START_SECTION:hud-->
 | Public GitHub activity | Count |
 | :-- | --: |
-| Public repositories | 48 |
+| Public repositories | 50 |
 | Original repositories | 21 |
 | Total public repository stars | 2 |
 | Integrated contributions to featured tech companies | 2 |
 | Open PRs to featured tech companies | 7 |
-| Contributions in last 365 days | 312 |
+| Contributions in last 365 days | 316 |
 
 **Primary repository languages:** Python (7), TypeScript (7), JavaScript (2), HTML (2), Go (1)
 <!--END_SECTION:hud-->
