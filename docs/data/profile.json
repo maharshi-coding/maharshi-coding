@@ -3,9 +3,23 @@
   "name": "Maharshi Kamleshkumar Barot",
   "avatar": "https://avatars.githubusercontent.com/u/261245761?v=4",
   "location": "Texas A&M University, Corpus Christi",
-  "generated_at": "2026-12-03T10:16:22+00:00",
+  "generated_at": "2026-12-04T08:57:05+00:00",
   "pinned": [],
   "repos": [
+    {
+      "name": "aws-durable-execution-sdk-go",
+      "full_name": "maharshi-coding/aws-durable-execution-sdk-go",
+      "url": "https://github.com/maharshi-coding/aws-durable-execution-sdk-go",
+      "description": "AWS Durable Execution SDK for Go",
+      "language": "Unspecified",
+      "stars": 0,
+      "topics": [],
+      "live": "https://docs.aws.amazon.com/durable-execution/",
+      "fork": true,
+      "archived": false,
+      "featured": false,
+      "tagline": "AWS Durable Execution SDK for Go"
+    },
     {
       "name": "android-security-lints",
       "full_name": "maharshi-coding/android-security-lints",
@@ -315,20 +329,6 @@
       "tagline": "The code is associated with the paper entitled \"KAN-ODEs: Kolmogorov-Arnold Network Ordinary Differential Equations for Learning Dynamical Systems and Hidden Physics\""
     },
     {
-      "name": "ai-tutor-app",
-      "full_name": "maharshi-coding/ai-tutor-app",
-      "url": "https://github.com/maharshi-coding/ai-tutor-app",
-      "description": "",
-      "language": "TypeScript",
-      "stars": 0,
-      "topics": [],
-      "live": null,
-      "fork": false,
-      "archived": false,
-      "featured": true,
-      "tagline": "Your AI tutor, powered by retrieval, voice and avatars"
-    },
-    {
       "name": "reinforcement-learning",
       "full_name": "maharshi-coding/reinforcement-learning",
       "url": "https://github.com/maharshi-coding/reinforcement-learning",
@@ -341,6 +341,20 @@
       "archived": false,
       "featured": false,
       "tagline": "Explore source and project history"
+    },
+    {
+      "name": "ai-tutor-app",
+      "full_name": "maharshi-coding/ai-tutor-app",
+      "url": "https://github.com/maharshi-coding/ai-tutor-app",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "live": null,
+      "fork": false,
+      "archived": false,
+      "featured": true,
+      "tagline": "Your AI tutor, powered by retrieval, voice and avatars"
     },
     {
       "name": "oss-agent",
@@ -846,10 +860,10 @@
     ],
     "open": [
       {
-        "title": "Fix private IPv4 address detection in UnintendedExposedUrlDetector",
-        "url": "https://github.com/google/android-security-lints/pull/16",
-        "repo": "google/android-security-lints",
-        "number": 16,
+        "title": "ci: add OpenSSF Scorecard security workflow",
+        "url": "https://github.com/aws/aws-durable-execution-sdk-go/pull/222",
+        "repo": "aws/aws-durable-execution-sdk-go",
+        "number": 222,
         "upstream": true,
         "state": "open"
       },
@@ -858,6 +872,14 @@
         "url": "https://github.com/facebookincubator/velox/pull/19928",
         "repo": "facebookincubator/velox",
         "number": 19928,
+        "upstream": true,
+        "state": "open"
+      },
+      {
+        "title": "Fix private IPv4 address detection in UnintendedExposedUrlDetector",
+        "url": "https://github.com/google/android-security-lints/pull/16",
+        "repo": "google/android-security-lints",
+        "number": 16,
         "upstream": true,
         "state": "open"
       },
@@ -1041,10 +1063,10 @@
   },
   "stats": {
     "created_at": "2026-02-12",
-    "public_repos": 50,
-    "forks": 29,
+    "public_repos": 51,
+    "forks": 30,
     "stars": 2,
-    "annual_contributions": 316
+    "annual_contributions": 318
   },
   "verified_upstream_integrations": [
     {
