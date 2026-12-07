@@ -3,7 +3,7 @@
   "name": "Maharshi Kamleshkumar Barot",
   "avatar": "https://avatars.githubusercontent.com/u/261245761?v=4",
   "location": "Texas A&M University, Corpus Christi",
-  "generated_at": "2026-12-07T08:12:54+00:00",
+  "generated_at": "2026-12-07T21:58:22+00:00",
   "pinned": [],
   "repos": [
     {
@@ -868,6 +868,14 @@
     ],
     "open": [
       {
+        "title": "DOC: Document direct use of LLMGenericTextConverter for custom LLM rewrites",
+        "url": "https://github.com/microsoft/PyRIT/pull/4776",
+        "repo": "microsoft/PyRIT",
+        "number": 4776,
+        "upstream": true,
+        "state": "open"
+      },
+      {
         "title": "Document intelligence: ingestion, guided input, cross-document propagation, data integrity",
         "url": "https://github.com/maharshi-coding/processforge-ai/pull/2",
         "repo": "maharshi-coding/processforge-ai",
@@ -912,14 +920,6 @@
         "url": "https://github.com/cloudflare/quiche/pull/2926",
         "repo": "cloudflare/quiche",
         "number": 2926,
-        "upstream": true,
-        "state": "open"
-      },
-      {
-        "title": "DOC: Document direct use of LLMGenericTextConverter for custom LLM rewrites",
-        "url": "https://github.com/microsoft/PyRIT/pull/4776",
-        "repo": "microsoft/PyRIT",
-        "number": 4776,
         "upstream": true,
         "state": "open"
       },
