@@ -100,7 +100,7 @@ A curated view of original public work. Each project links to its real repositor
 | **orlog-game** —  | JavaScript | 0 | [Code](https://github.com/maharshi-coding/orlog-game) |
 | **processforge-ai** — ProcessForge AI — offline-first, local-LLM process-engineering agent with deterministic va | Python | 0 | [Code](https://github.com/maharshi-coding/processforge-ai) |
 | **reinforcement-learning** —  | HTML | 0 | [Code](https://github.com/maharshi-coding/reinforcement-learning) |
-| **XAIFlow** — Visual machine learning workflows with SHAP/LIME explanations, experiment tracking, model  | TypeScript | 0 | [Code](https://github.com/maharshi-coding/XAIFlow) |
+| **XAIFlow** — Visual machine learning workflows with SHAP/LIME explanations, experiment tracking, model  | Python | 0 | [Code](https://github.com/maharshi-coding/XAIFlow) |
 
 </details>
 
@@ -202,9 +202,9 @@ _GitHub merge and Meta CodeSync integration are labeled separately. These are pu
 | Total public repository stars | 2 |
 | Integrated contributions to featured tech companies | 2 |
 | Open PRs to featured tech companies | 7 |
-| Contributions in last 365 days | 334 |
+| Contributions in last 365 days | 337 |
 
-**Primary repository languages:** Python (7), TypeScript (7), JavaScript (2), HTML (2), Go (1)
+**Primary repository languages:** Python (8), TypeScript (6), JavaScript (2), HTML (2), Go (1)
 <!--END_SECTION:hud-->
 
 <details>
