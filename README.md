@@ -104,7 +104,7 @@ A curated view of original public work. Each project links to its real repositor
 
 </details>
 
-<details><summary>Open the 30-repository public fork archive</summary>
+<details><summary>Open the 31-repository public fork archive</summary>
 
 _Forks are shown separately from original projects._
 
@@ -113,6 +113,7 @@ _Forks are shown separately from original projects._
 - [android-security-lints](https://github.com/maharshi-coding/android-security-lints)
 - [aws-c-io](https://github.com/maharshi-coding/aws-c-io)
 - [aws-durable-execution-sdk-go](https://github.com/maharshi-coding/aws-durable-execution-sdk-go)
+- [aws-lc](https://github.com/maharshi-coding/aws-lc)
 - [aws-xray-sdk-node](https://github.com/maharshi-coding/aws-xray-sdk-node)
 - [click](https://github.com/maharshi-coding/click)
 - [cudf-spark](https://github.com/maharshi-coding/cudf-spark)
@@ -197,12 +198,12 @@ _GitHub merge and Meta CodeSync integration are labeled separately. These are pu
 <!--START_SECTION:hud-->
 | Public GitHub activity | Count |
 | :-- | --: |
-| Public repositories | 51 |
+| Public repositories | 52 |
 | Original repositories | 21 |
 | Total public repository stars | 2 |
 | Integrated contributions to featured tech companies | 2 |
 | Open PRs to featured tech companies | 7 |
-| Contributions in last 365 days | 337 |
+| Contributions in last 365 days | 339 |
 
 **Primary repository languages:** Python (8), TypeScript (6), JavaScript (2), HTML (2), Go (1)
 <!--END_SECTION:hud-->
